@@ -1,5 +1,5 @@
 {% set name = "memory_graph" %}
-{% set version = "0.3.94" %}
+{% set version = "0.3.95" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: f8766f459ada6ee53a923e0a4fceaeb30c64b55ad7792694439d9e25f2c9d96a
+  sha256: 8831f550cb20b785e1c0205eda8edfa7f52eaee62106964e62f637561682c79e
 
 build:
   noarch: python
